@@ -1,0 +1,18 @@
+timestamp,execution_id,athlete_id,meal_id,source,outcome,error
+2026-12-07 14:01:18,1,A00,,,Error,Gemini returned no food items [line 11]
+2026-12-07 14:04:48,2,A00,,,Error,Gemini returned no food items [line 11]
+2026-12-07 14:11:07,3,A01,,,Error,Max iterations (10) reached. The agent could not complete the task within the allowed number of iterations.
+2026-12-07 14:18:50,4,A01,M1796670989712,athlete,Needs review,
+2026-12-07 14:21:11,5,A02,M1796671197556,athlete,Logged,
+2026-12-07 14:22:54,6,A03,,,Error,The service is receiving too many requests from you
+2026-12-07 14:23:40,7,A04,,,Error,The service is receiving too many requests from you
+2026-12-07 14:24:54,8,A05,,,Error,The service is receiving too many requests from you
+2026-12-07 14:46:54,9,A03,M1796672764650,athlete,Logged,
+2026-12-07 14:48:12,10,A04,M1796672858517,athlete,Needs review,
+2026-12-07 14:48:58,11,A05,M1796672922156,athlete,Needs review,
+2026-12-07 15:27:44,12,A00,M1796675247486,athlete,Needs review,
+2026-12-07 15:28:36,13,A04,M1796672858517,staff_approve,Approved,
+2026-12-07 15:29:11,14,A01,M1796675329654,staff_replay,Needs review,
+2026-12-07 15:29:43,15,A05,M1796675362157,staff_override,Needs review,
+2026-12-07 15:34:55,19,A11,,,Error,Gemini did not return JSON: ```json
+2026-12-07 15:38:10,20,A11,M1796675864812,athlete,Logged,

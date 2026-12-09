@@ -1,0 +1,11 @@
+Photo log, Project A test runs of Dec 7, 2026. Photos are in work/photos/. None of them has a nutrition label, so label_kcal is empty for every run.
+
+A00_not_food_test.png   plain gray image, not food, on purpose. Two runs: Error, "Gemini returned no food items".
+A01_eggs.jpeg           two boiled eggs (IMG_0842). Run 1: Error, agent step limit after USDA 400 errors. Run 2: Needs review, 310 kcal Gemini, 340 kcal USDA. Staff replay later: Needs review again.
+A02_tacos.jpeg          six tacos and chips (IMG_0053). Logged, 1700 kcal Gemini, 2181 kcal USDA. A later test run as A00 on the two step lookup: Needs review, 1820 and 2176.
+A03_yogurt_bowl.jpeg    yogurt bowl with berries and granola (IMG_0696). Run 1: Error, Gemini quota. Run 2: Logged, 299 and 326.
+A04_pizza.jpeg          whole pizza (IMG_1003). Run 1: Error, Gemini quota. Run 2: Needs review, 1800 and 1801. Staff approve: Approved.
+A05_waffle.jpeg         chocolate chip waffle with a cup of butter (IMG_3718). Run 1: Error, Gemini quota. Run 2: Needs review, 550 and 656. Staff override, spread changed to butter 14 g: 714 kcal, Needs review.
+A11_yogurt_bowl_blurred_dark.jpeg   a blurred and darkened copy of A03, made on purpose as a hard case. Run 1: Error, Gemini split its JSON over two parts. Run 2 after the fix: Logged, 302 and 298, lowest confidence 0.6, which is exactly the cutoff.
+
+Sheet exports of Dec 8, 1 PM: work/meals.csv (9 rows), work/review_queue.csv (6 rows), work/runs.csv (17 rows).
